@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CompanyGame en la [[UNIVERSIDAD_CORTA]]</title>
+    <title>CompanyGame en la UniCesar</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&display=swap');
 
@@ -565,6 +565,12 @@
             .chain-arrow { transform: rotate(90deg); }
             .slide-content { padding: 30px 25px; }
         }
+        /* ===== PraxiLab en las fichas (añadido para UniCesar) ===== */
+        .px-mention { color: #6E7FC4; font-weight: 600; }
+        .px-extra { margin-top: 30px; background: #F5F6FC; border: 1px solid #DDE1F3; border-left: 5px solid #6E7FC4; border-radius: 14px; padding: 20px 24px; }
+        .px-extra h3 { font-family: 'Montserrat', sans-serif; color: #4F5FA8; font-size: 1.15em; margin-bottom: 4px; }
+        .px-extra-sub { color: #777; font-size: 0.9em; }
+        .px-sim { color: #4F5FA8; font-weight: 700; }
     </style>
 </head>
 <body>
@@ -575,8 +581,8 @@
     <div class="intro-logo">
     <img class="brand-logo" src="assets/logo-sdn.png" alt="Simuladores de Negocios Colombia">
     </div>
-    <h1>CompanyGame en la [[UNIVERSIDAD_CORTA]]</h1>
-    <p>Mapeo curricular de la [[FACULTAD]]</p>
+    <h1>CompanyGame en la UniCesar</h1>
+    <p>Mapeo curricular de la Facultad de Ciencias Administrativas, Contables y Económicas</p>
     <button class="start-btn" onclick="startPresentation()">▶ INICIAR PRESENTACIÓN</button>
 </div>
 
@@ -591,15 +597,15 @@
             <div class="hero-logo">
             <img class="brand-logo hero-brand-logo" src="assets/logo-sdn.png" alt="Simuladores de Negocios Colombia">
             </div>
-            <h1>CompanyGame en la [[UNIVERSIDAD_CORTA]]</h1>
-            <p class="subtitle">Mapeo curricular de la [[FACULTAD]]</p>
+            <h1>CompanyGame en la UniCesar</h1>
+            <p class="subtitle">Mapeo curricular de la Facultad de Ciencias Administrativas, Contables y Económicas</p>
             <p class="hero-context">
-                Revisamos los planes de estudio de los [[N_PROGRAMAS_TXT]] pregrados de la [[FACULTAD_CORTA]] frente al catálogo CompanyGame, asignatura por asignatura. <strong>[[N_ENCAJE]] asignaturas pueden trabajarse hoy con un simulador</strong>, con <strong>[[N_SIMULADORES]] simuladores</strong> del catálogo al que ya tienen acceso — de primer semestre a último, en los [[N_PROGRAMAS_TXT]] programas. Esta presentación muestra exactamente cuáles son, programa por programa.
+                Revisamos los planes de estudio de los cinco pregrados de la FACE frente al catálogo CompanyGame, asignatura por asignatura. <strong>44 asignaturas pueden trabajarse hoy con un simulador</strong>, con <strong>18 simuladores</strong> del catálogo — del primer al noveno semestre, en los cinco programas. Los simuladores PraxiLab de práctica contable se suman en tres de ellos. Esta presentación muestra exactamente cuáles son, programa por programa.
             </p>
             <div class="hero-badges">
-                <span class="hero-badge">✅ [[N_ENCAJE]] asignaturas con simulador</span>
-                <span class="hero-badge">🎯 [[N_PERFECTO]] sin cambiar el temario</span>
-                <span class="hero-badge">🎮 [[N_SIMULADORES]] simuladores del catálogo</span>
+                <span class="hero-badge">✅ 44 asignaturas con simulador</span>
+                <span class="hero-badge">🎯 20 sin cambiar el temario</span>
+                <span class="hero-badge">🎮 18 simuladores del catálogo</span>
                 <span class="hero-badge">🎓 5 pregrados</span>
             </div>
             <div class="hero-brand">
@@ -619,7 +625,7 @@
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
-            <p style="color:#555;line-height:1.7;">CompanyGame ofrece <strong style="color:var(--primary-dark);">41 simuladores</strong> de negocio organizados por nivel de dificultad (1 a 7) y área de conocimiento. De ese catálogo, <strong style="color:var(--primary-dark);">[[N_SIMULADORES]] simuladores</strong> ya tienen una asignatura donde encajan en la [[FACULTAD_CORTA]]. Los simuladores que más aparecen en el mapeo son <strong>ContaTrainer</strong>, <strong>Corbatul</strong>, <strong>Business Strategy</strong>, <strong>Business Chef</strong> y <strong>Fitness Gym</strong>.</p>
+            <p style="color:#555;line-height:1.7;">CompanyGame ofrece <strong style="color:var(--primary-dark);">41 simuladores</strong> de negocio organizados por nivel de dificultad (1 a 7) y área de conocimiento. De ese catálogo, <strong style="color:var(--primary-dark);">18 simuladores</strong> ya tienen una asignatura donde encajan en la FACE. Los que más aparecen en el mapeo son <strong>ContaTrainer</strong>, <strong>T-Shirt</strong>, <strong>Advisor Jr.</strong> y <strong>Fitness Gym</strong>: los cuatro están en los cinco pregrados.</p>
 
             <div class="cartelera-container">
                 <img class="cartelera-img" src="assets/cartelera.jpg" alt="Cartelera de simuladores CompanyGame" loading="lazy" onclick="openLightbox('assets/cartelera.jpg','Cartelera completa de simuladores CompanyGame — Niveles 1 a 7 por área de negocio')">
@@ -641,51 +647,160 @@
     </div>
 
 
+    <!-- ===================== SLIDE · CARTELERA PRAXILAB (añadido; tomado del deck SENA CLEM) =====================
+         Textos de cada simulador tomados de plantilla-mapeo-praxilab/catalogo.js (guías para docentes,
+         revisadas el 12-nov-2026). Identidad PraxiLab solo dentro del panel: azul noche #0C1730, acento #4C8DFF. -->
+    <div class="slide" id="slidePraxilab">
+        <style>
+            .px-panel { background: linear-gradient(135deg, #0C1730 0%, #16264A 100%); border-radius: 20px; padding: 34px 36px 30px; margin-top: 26px; box-shadow: 0 10px 34px rgba(12,23,48,0.25); }
+            .px-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
+            .px-logo { height: 46px; width: auto; display: block; }
+            .px-tag { color: #9FB3D9; font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 0.95em; letter-spacing: 0.04em; }
+            .px-lines { display: grid; grid-template-columns: 1fr 3fr 1fr; gap: 16px; }
+            .px-line-h { color: #4C8DFF; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.78em; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+            .px-group { display: grid; gap: 14px; }
+            .px-group.three { grid-template-columns: repeat(3, 1fr); }
+            .px-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.10); border-top: 5px solid var(--c); border-radius: 14px; padding: 18px 18px 16px; color: #E6ECF7; display: flex; flex-direction: column; height: 100%; box-sizing: border-box; }
+            .px-name { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.22em; color: #FFFFFF; margin-bottom: 8px; display: flex; align-items: center; gap: 9px; }
+            .px-name i { width: 12px; height: 12px; border-radius: 3px; background: var(--c); display: inline-block; flex: none; }
+            .px-does { font-size: 0.9em; line-height: 1.5; margin: 0 0 12px; color: #E6ECF7; }
+            .px-fmt { align-self: flex-start; background: rgba(76,141,255,0.18); color: #CFE0FF; border-radius: 999px; padding: 4px 11px; font-size: 0.74em; font-weight: 600; margin-bottom: 10px; }
+            .px-ev { font-size: 0.78em; line-height: 1.45; color: #9FB3D9; margin: auto 0 0; }
+            .px-ev b { color: #C9D6EE; font-weight: 600; }
+            @media (max-width: 1100px) { .px-lines { grid-template-columns: 1fr; } .px-group.three { grid-template-columns: 1fr; } }
+        </style>
+        <div class="slide-header">
+            <h1>🧪 Simuladores PraxiLab</h1>
+            <h2>La línea de simulación profesional para la práctica contable: auditoría, tributaria y sostenibilidad</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <p style="color:#555;line-height:1.7;">Además de CompanyGame, el mapeo considera los simuladores <strong style="color:var(--primary-dark);">PraxiLab</strong>. En ellos el estudiante no responde preguntas sobre la norma: <strong>hace el trabajo</strong>. Recibe el encargo de una empresa colombiana ficticia, lee el expediente con criterio y entrega lo que entregaría un contador, acompañado por personajes con IA que orientan, revisan o presionan, como en una firma real.</p>
+
+            <div class="px-panel">
+                <div class="px-top">
+                    <img class="px-logo" src="assets/logo-praxilab-negativo.svg" alt="PraxiLab">
+                    <span class="px-tag">5 simuladores · 3 líneas del ejercicio profesional</span>
+                </div>
+                <div class="px-lines">
+                    <div>
+                        <div class="px-line-h">Auditoría</div>
+                        <div class="px-group">
+                            <div class="px-card" style="--c:#4B49C6;">
+                                <div class="px-name"><i></i>AudiTek</div>
+                                <p class="px-does">Audita una empresa colombiana bajo las NIA, de la aceptación del cliente al dictamen firmado.</p>
+                                <span class="px-fmt">Individual</span>
+                                <p class="px-ev"><b>Entrega:</b> dictamen firmado, informe de auditoría detallado y carta a la gerencia, con sus papeles de trabajo.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="px-line-h">Tributaria</div>
+                        <div class="px-group three">
+                            <div class="px-card" style="--c:#4A968E;">
+                                <div class="px-name"><i></i>RentaSim</div>
+                                <p class="px-does">Concilia la contabilidad NIIF con lo fiscal y liquida la declaración de renta de una empresa.</p>
+                                <span class="px-fmt">Individual · 15 a 20 h</span>
+                                <p class="px-ev"><b>Entrega:</b> memorando de riesgos, conciliación fiscal, declaración de renta y carta a la gerencia.</p>
+                            </div>
+                            <div class="px-card" style="--c:#C77400;">
+                                <div class="px-name"><i></i>TerriTek</div>
+                                <p class="px-does">Decide en qué municipio se paga el ICA de una empresa que opera en varios, y defiende esa posición.</p>
+                                <span class="px-fmt">Individual · hasta 3 rondas de 30 a 45 min</span>
+                                <p class="px-ev"><b>Entrega:</b> atribución de cada ingreso a su municipio, retenciones con soporte, fundamento y defensa ante el municipio.</p>
+                            </div>
+                            <div class="px-card" style="--c:#C43B18;">
+                                <div class="px-name"><i></i>ProcediTek</div>
+                                <p class="px-does">Defiende a un cliente ante la DIAN: requerimiento especial, liquidación oficial y recurso de reconsideración.</p>
+                                <span class="px-fmt">En firma de 3 o 4 con roles · 7 a 14 h</span>
+                                <p class="px-ev"><b>Entrega:</b> memorando de estrategia, índice probatorio, cuadros de sanciones, escritos radicados y memorando al cliente.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="px-line-h">Sostenibilidad</div>
+                        <div class="px-group">
+                            <div class="px-card" style="--c:#4E8A20;">
+                                <div class="px-name"><i></i>SosteniTek ESG</div>
+                                <p class="px-does">Decide qué asuntos de sostenibilidad son materiales y lo sostiene cuando la gerencia presiona.</p>
+                                <span class="px-fmt">Individual · 19 a 24 h</span>
+                                <p class="px-ev"><b>Entrega:</b> matriz de doble materialidad, decisión sobre cada dato no financiero y sustentación escrita.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-grid cols4" style="margin-top:30px;">
+                <div class="card bd-teal">
+                    <div class="card-icon">📁</div>
+                    <h3>Un encargo completo</h3>
+                    <p>Un expediente que hay que leer con criterio y un cliente con nombre propio, como en el ejercicio real.</p>
+                </div>
+                <div class="card bd-green">
+                    <div class="card-icon">⚖️</div>
+                    <h3>Decisiones con fundamento</h3>
+                    <p>Cada ajuste, hallazgo o posición se sustenta en la norma y en la prueba. No hay opciones servidas.</p>
+                </div>
+                <div class="card bd-amber">
+                    <div class="card-icon">🎯</div>
+                    <h3>Una nota defendible</h3>
+                    <p>El simulador califica con reglas fijas contra la clave del caso. <strong>La IA no decide qué es correcto.</strong></p>
+                </div>
+                <div class="card bd-purple">
+                    <div class="card-icon">🧭</div>
+                    <h3>Integrado al curso</h3>
+                    <p>El docente lo ancla a su curso, sigue el avance de cada estudiante y la nota llega sola al libro de calificaciones.</p>
+                </div>
+            </div>
+
+            <p style="color:#555;line-height:1.7;margin-top:26px;">En la FACE, <strong>AudiTek</strong>, <strong>RentaSim</strong>, <strong>ProcediTek</strong> y <strong>SosteniTek ESG</strong> aparecen en las fichas de Contaduría Pública, Administración de Empresas y Administración de Empresas Turísticas y Hoteleras: junto a CompanyGame, marcados como <span class="px-mention">+ (PraxiLab)</span>, o en el bloque <span class="px-mention">Además, con PraxiLab</span>.</p>
+        </div>
+    </div>
+
+
     <!-- ===================== SLIDE 3: LO QUE YA SE PUEDE HACER ===================== -->
     <div class="slide" id="slide3">
         <div class="slide-header">
             <h1>✅ Lo que ya se puede hacer hoy</h1>
-            <h2>[[N_ENCAJE]] asignaturas de los [[N_PROGRAMAS_TXT]] pregrados pueden trabajarse con simuladores del catálogo actual</h2>
+            <h2>44 asignaturas de los cinco pregrados pueden trabajarse con simuladores del catálogo actual</h2>
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
-            <p style="color:#555;line-height:1.7;">Revisamos el plan de estudios de los <strong style="color:var(--primary-dark);">[[N_PROGRAMAS_TXT]] pregrados</strong> de la [[FACULTAD_CORTA]] y buscamos, para cada asignatura, el simulador del catálogo que mejor la acompaña. No es una intuición ni una muestra: es una revisión asignatura por asignatura. Y no requiere comprar nada nuevo — todo sale del catálogo al que la [[FACULTAD_CORTA]] ya tiene acceso.</p>
+            <p style="color:#555;line-height:1.7;">Revisamos el plan de estudios de los <strong style="color:var(--primary-dark);">cinco pregrados</strong> de la FACE y buscamos, para cada asignatura, el simulador del catálogo que mejor la acompaña. No es una intuición ni una muestra: es una revisión asignatura por asignatura.</p>
 
             <div class="card-grid cols4">
                 <div class="card bd-teal">
                     <div class="card-icon">🎯</div>
-                    <h3>[[N_ENCAJE]] asignaturas</h3>
-                    <p>Pueden apoyarse hoy en un simulador, repartidas entre los [[N_PROGRAMAS_TXT]] pregrados y <strong>de primer a último semestre</strong>.</p>
+                    <h3>44 asignaturas</h3>
+                    <p>Pueden apoyarse hoy en un simulador, repartidas entre los cinco pregrados y <strong>del primer al noveno semestre</strong>.</p>
                 </div>
                 <div class="card bd-green">
                     <div class="card-icon">✅</div>
-                    <h3>[[N_PERFECTO]] entran tal cual</h3>
-                    <p>El simulador cubre el <strong>núcleo</strong> de la asignatura: entra sin modificar el temario ni el sistema de evaluación.</p>
+                    <h3>20 de aplicación directa</h3>
+                    <p>El simulador cubre el <strong>núcleo</strong> de la asignatura: se usa sin modificar el temario ni el sistema de evaluación.</p>
                 </div>
                 <div class="card bd-amber">
                     <div class="card-icon">🧩</div>
-                    <h3>[[N_PARCIAL]] con adaptación</h3>
-                    <p>El simulador aporta la operación viva y el docente añade su capa. <strong>El docente conserva el control del curso.</strong></p>
+                    <h3>24 como apoyo al curso</h3>
+                    <p>El simulador aporta la operación viva y se integra a lo que el docente ya enseña. <strong>El docente conserva el control del curso.</strong></p>
                 </div>
                 <div class="card bd-purple">
                     <div class="card-icon">🎮</div>
-                    <h3>[[N_SIMULADORES]] simuladores</h3>
-                    <p>Del catálogo CompanyGame, con nivel <strong>N1 a N7</strong>: hay uno adecuado tanto para primer semestre como para las asignaturas de síntesis.</p>
+                    <h3>18 simuladores</h3>
+                    <p>Del catálogo CompanyGame, con nivel <strong>N1 a N5</strong>: hay uno adecuado tanto para primer semestre como para las asignaturas del final de la carrera.</p>
                 </div>
             </div>
 
-            <!-- VARIABLE · el hallazgo que ordena la propuesta. En la USC fueron las asignaturas
-                 transversales; en otra universidad puede ser otro. Si no hay un hallazgo
-                 claro, borra este acordeón entero y también el slide de transversales. -->
             <div class="factor-accordion" style="margin-top:35px;">
                 <div class="factor-item active">
                     <div class="factor-header factor-orange" onclick="toggleFactor(this)">
-                        <span>💡 [[TITULO_HALLAZGO]]</span>
+                        <span>💡 Cuatro simuladores recorren los cinco programas</span>
                         <span class="factor-icon">▼</span>
                     </div>
                     <div class="factor-body">
                         <div class="factor-content">
-                            [[PARRAFO_HALLAZGO]]
+                            <strong>ContaTrainer</strong> y <strong>T-Shirt</strong> acompañan Fundamentos contables y Fundamentos de administración en los cinco pregrados, siempre con aplicación directa. <strong>Advisor Jr.</strong>, en Matemáticas financieras, y <strong>Fitness Gym</strong>, en la formulación de proyectos, también están en los cinco. Por eso la propuesta se ordena desde ese núcleo común de la FACE hacia lo propio de cada programa: la hotelería en Turismo, la exportación en Comercio Internacional, la práctica contable con PraxiLab en Contaduría.
                         </div>
                     </div>
                 </div>
@@ -698,31 +813,30 @@
     <div class="slide" id="slide4">
         <div class="slide-header">
             <h1>🎓 Alcance por programa</h1>
-            <h2>Los [[N_PROGRAMAS_TXT]] pregrados tienen asignaturas listas para empezar — las [[N_PROGRAMAS_TXT]] fichas siguientes las detallan una por una</h2>
+            <h2>Los cinco pregrados tienen asignaturas listas para empezar — las cinco fichas siguientes las detallan una por una</h2>
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
-            <p style="color:#555;line-height:1.7;">Ningún programa se queda fuera y ninguno depende de un solo simulador. En los [[N_PROGRAMAS_TXT]], el recorrido arranca en <strong style="color:var(--primary-dark);">primer semestre</strong> y llega hasta las asignaturas de síntesis del final de la carrera.</p>
+            <p style="color:#555;line-height:1.7;">Ningún programa se queda fuera y ninguno depende de un solo simulador. En los cinco, el recorrido arranca en el <strong style="color:var(--primary-dark);">primer año</strong> y se extiende hasta los semestres de profundización.</p>
 
             <table class="data-table">
                 <thead>
                     <tr>
                         <th>Programa</th>
                         <th style="text-align:center;">Asignaturas con simulador</th>
-                        <th style="text-align:center;">Entran tal cual</th>
-                        <th style="text-align:center;">Con adaptación</th>
+                        <th style="text-align:center;">Aplicación directa</th>
+                        <th style="text-align:center;">Como apoyo al curso</th>
                         <th style="text-align:center;">Simuladores</th>
                         <th style="text-align:center;">Semestres</th>
                     </tr>
                 </thead>
                 <tbody>
-<!-- VARIABLE · una fila por programa, ordenadas de más a menos asignaturas.
-     badge-green para los de arriba, badge-teal para los de abajo. Sin porcentajes:
-     el criterio editorial es no dar el denominador (ver CLAUDE.md). -->
-                    <tr><td><strong>[[PROGRAMA_1]]</strong></td><td style="text-align:center;"><span class="badge badge-green">[[P1_ENCAJE]]</span></td><td style="text-align:center;">[[P1_PERFECTO]]</td><td style="text-align:center;">[[P1_PARCIAL]]</td><td style="text-align:center;">[[P1_SIMULADORES]]</td><td style="text-align:center;">[[P1_SEMESTRES]]</td></tr>
-                    <tr><td><strong>[[PROGRAMA_2]]</strong></td><td style="text-align:center;"><span class="badge badge-green">[[P2_ENCAJE]]</span></td><td style="text-align:center;">[[P2_PERFECTO]]</td><td style="text-align:center;">[[P2_PARCIAL]]</td><td style="text-align:center;">[[P2_SIMULADORES]]</td><td style="text-align:center;">[[P2_SEMESTRES]]</td></tr>
-                    <tr><td><strong>[[PROGRAMA_3]]</strong></td><td style="text-align:center;"><span class="badge badge-teal">[[P3_ENCAJE]]</span></td><td style="text-align:center;">[[P3_PERFECTO]]</td><td style="text-align:center;">[[P3_PARCIAL]]</td><td style="text-align:center;">[[P3_SIMULADORES]]</td><td style="text-align:center;">[[P3_SEMESTRES]]</td></tr>
-                    <tr style="background:#E4F4FC;"><td><strong>Total [[FACULTAD_CORTA]]</strong></td><td style="text-align:center;"><strong>[[N_ENCAJE]]</strong></td><td style="text-align:center;"><strong>[[N_PERFECTO]]</strong></td><td style="text-align:center;"><strong>[[N_PARCIAL]]</strong></td><td style="text-align:center;"><strong>[[N_SIMULADORES]]</strong></td><td style="text-align:center;"><strong>[[RANGO_SEMESTRES]]</strong></td></tr>
+                    <tr><td><strong>Administración de Empresas Turísticas y Hoteleras</strong></td><td style="text-align:center;"><span class="badge badge-green">12</span></td><td style="text-align:center;">6</td><td style="text-align:center;">6</td><td style="text-align:center;">12</td><td style="text-align:center;">1 – 9</td></tr>
+                    <tr><td><strong>Administración de Empresas</strong></td><td style="text-align:center;"><span class="badge badge-green">12</span></td><td style="text-align:center;">5</td><td style="text-align:center;">7</td><td style="text-align:center;">12</td><td style="text-align:center;">1 – 9</td></tr>
+                    <tr><td><strong>Comercio Internacional</strong></td><td style="text-align:center;"><span class="badge badge-green">8</span></td><td style="text-align:center;">4</td><td style="text-align:center;">4</td><td style="text-align:center;">8</td><td style="text-align:center;">2 – 8</td></tr>
+                    <tr><td><strong>Contaduría Pública</strong></td><td style="text-align:center;"><span class="badge badge-teal">6</span></td><td style="text-align:center;">3</td><td style="text-align:center;">3</td><td style="text-align:center;">6</td><td style="text-align:center;">1 – 7</td></tr>
+                    <tr><td><strong>Economía</strong></td><td style="text-align:center;"><span class="badge badge-teal">6</span></td><td style="text-align:center;">2</td><td style="text-align:center;">4</td><td style="text-align:center;">6</td><td style="text-align:center;">1 – 8</td></tr>
+                    <tr style="background:#E4F4FC;"><td><strong>Total FACE</strong></td><td style="text-align:center;"><strong>44</strong></td><td style="text-align:center;"><strong>20</strong></td><td style="text-align:center;"><strong>24</strong></td><td style="text-align:center;"><strong>18</strong></td><td style="text-align:center;"><strong>1 – 9</strong></td></tr>
                 </tbody>
             </table>
 
@@ -730,17 +844,17 @@
                 <div class="card bd-green">
                     <div class="card-icon">🚀</div>
                     <h3>Todos pueden empezar ya</h3>
-                    <p>Cada programa tiene entre <strong>[[MIN_PERFECTO]] y [[MAX_PERFECTO]] asignaturas</strong> donde el simulador entra sin tocar el temario. No hace falta rediseñar nada para arrancar.</p>
+                    <p>Cada programa tiene entre <strong>2 y 6 asignaturas</strong> donde el simulador entra sin tocar el temario. No hace falta rediseñar nada para arrancar.</p>
                 </div>
                 <div class="card bd-teal">
                     <div class="card-icon">🧭</div>
-                    <h3>De primero a último semestre</h3>
-                    <p>En los [[N_PROGRAMAS_TXT]] pregrados el recorrido cubre toda la carrera: el estudiante no vive un evento aislado, sino una <strong>progresión</strong>.</p>
+                    <h3>A lo largo de la carrera</h3>
+                    <p>En los cinco pregrados el recorrido va del primer año a la profundización: el estudiante no vive un evento aislado, sino una <strong>progresión</strong>.</p>
                 </div>
                 <div class="card bd-purple">
                     <div class="card-icon">🤝</div>
-                    <h3>Un solo proyecto, no [[N_PROGRAMAS_TXT]]</h3>
-                    <p>Los programas comparten asignaturas y simuladores, así que la capacitación y el diseño se hacen <strong>una vez para toda la [[FACULTAD_CORTA]]</strong>.</p>
+                    <h3>Un solo proyecto, no cinco</h3>
+                    <p>Los programas comparten asignaturas y simuladores, así que la capacitación y el diseño se hacen <strong>una vez para toda la FACE</strong>.</p>
                 </div>
             </div>
         </div>
@@ -755,46 +869,196 @@
 
      Convención de color, la misma del slide 3:
         verde  = encaje perfecto (entra sin tocar el temario)
-        ámbar  = encaje parcial  (el docente adapta)
+        ámbar  = encaje parcial  (el simulador se usa como apoyo al curso)
      Badges de nivel del simulador: badge-green N1-2 · badge-teal N3-4 ·
      badge-amber N4-5 · badge-orange N5 · badge-purple N6-7
      ================================================================================= -->
     <div class="slide" id="slideFicha1">
         <div class="slide-header">
-            <h1>🎓 [[PROGRAMA]]</h1>
-            <h2>Ficha [[FICHA_N]] de [[N_PROGRAMAS_NUM]] · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
+            <h1>🎓 Administración de Empresas Turísticas y Hoteleras</h1>
+            <h2>Ficha 1 de 5 · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
             <div class="fk-row">
-                <div class="fk"><span class="fk-n">[[PROG_ENCAJE]]</span><span class="fk-l">asignaturas con simulador</span></div>
-                <div class="fk fk-green"><span class="fk-n">[[PROG_PERFECTO]]</span><span class="fk-l">entran sin modificar el temario</span></div>
-                <div class="fk fk-amber"><span class="fk-n">[[PROG_PARCIAL]]</span><span class="fk-l">con una adaptación del docente</span></div>
-                <div class="fk fk-blue"><span class="fk-n">[[PROG_SIMULADORES]]</span><span class="fk-l">simuladores del catálogo</span></div>
+                <div class="fk"><span class="fk-n">12</span><span class="fk-l">asignaturas con simulador</span></div>
+                <div class="fk fk-green"><span class="fk-n">6</span><span class="fk-l">entran sin modificar el temario</span></div>
+                <div class="fk fk-amber"><span class="fk-n">6</span><span class="fk-l">como apoyo al curso</span></div>
+                <div class="fk fk-blue"><span class="fk-n">12</span><span class="fk-l">simuladores del catálogo</span></div>
             </div>
 
             <div class="two-col" style="margin-top:34px;">
                 <div>
-                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · [[PROG_PERFECTO]]</h3>
+                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · 6</h3>
                     <p style="color:#777;font-size:0.92em;">El simulador entra sin modificar el temario</p>
                     <table class="data-table ficha-tbl" style="margin-top:14px;">
                         <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
                         <tbody>
-<!-- VARIABLE · una fila por asignatura, ordenadas por semestre. Del Excel del mapeo. -->
-                            <tr><td>[[SEM]]</td><td>[[ASIGNATURA]]</td><td>[[SIMULADOR]] <span class="badge badge-green">[[NIVEL]]</span></td></tr>
-                            <tr><td>[[SEM]]</td><td>[[ASIGNATURA]]</td><td>[[SIMULADOR]] <span class="badge badge-green">[[NIVEL]]</span></td></tr>
+                            <tr><td>1</td><td>Fundamento de administración</td><td>T-Shirt <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>1</td><td>Fundamento contable</td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>4</td><td>Investigación de mercados</td><td>FOCUS <span class="badge badge-orange">N5</span></td></tr>
+                            <tr><td>6</td><td>Enología, mesa y bar</td><td>Casa Guadalupe <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>Gerencia financiera</td><td>Corbatul <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>8</td><td>Plan de negocio exportador</td><td>Avocado Expand <span class="badge badge-teal">N3-4</span></td></tr>
                         </tbody>
                     </table>
                 </div>
                 <div>
-                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · [[PROG_PARCIAL]]</h3>
-                    <p style="color:#777;font-size:0.92em;">El docente adapta y conserva el control del curso</p>
+                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · 6</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador se ajusta al curso y el docente conserva el control</p>
                     <table class="data-table ficha-tbl" style="margin-top:14px;">
                         <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
                         <tbody>
-<!-- VARIABLE · una fila por asignatura, ordenadas por semestre. Del Excel del mapeo. -->
-                            <tr><td>[[SEM]]</td><td>[[ASIGNATURA]]</td><td>[[SIMULADOR]] <span class="badge badge-teal">[[NIVEL]]</span></td></tr>
-                            <tr><td>[[SEM]]</td><td>[[ASIGNATURA]]</td><td>[[SIMULADOR]] <span class="badge badge-teal">[[NIVEL]]</span></td></tr>
+                            <tr><td>1</td><td>Teoría turística</td><td>Hotel Virtual <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>5</td><td>Matemática financiera</td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td></tr>
+                            <tr><td>5</td><td>Marketing for tourism</td><td>Food Company <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>Formulación y evaluación de proyectos</td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>Gestión sostenible en hotelería y alojamiento</td><td>ESG Management <span class="badge badge-orange">N5</span></td></tr>
+                            <tr><td>9</td><td>Emprendimiento empresarial turístico</td><td>Business Chef <span class="badge badge-orange">N5</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="px-extra">
+                <h3>🧪 Además, con PraxiLab · 1</h3>
+                <p class="px-extra-sub">Simuladores de práctica profesional contable · complementan la ficha y no suman en sus cifras</p>
+                <table class="data-table ficha-tbl" style="margin-top:12px;">
+                    <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                    <tbody>
+                        <tr><td>8</td><td>Regulación y tributación</td><td><span class="px-sim">RentaSim</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="factor-accordion" style="margin-top:36px;">
+                <div class="factor-item active">
+                    <div class="factor-header factor-orange" onclick="toggleFactor(this)">
+                        <span>💡 Lo que gana el programa</span>
+                        <span class="factor-icon">▼</span>
+                    </div>
+                    <div class="factor-body">
+                        <div class="factor-content">Es la ficha con más asignaturas de aplicación directa de la FACE. El sector entra desde primer semestre, con <strong>Hotel Virtual</strong> en Teoría turística; pasa por alimentos y bebidas con <strong>Casa Guadalupe</strong> en Enología, mesa y bar, y cierra en noveno con <strong>Business Chef</strong> en Emprendimiento empresarial turístico. En el camino, la investigación de mercados (FOCUS), la gerencia financiera (Corbatul) y el plan de negocio exportador (Avocado Expand) se trabajan con simuladores que entran sin modificar el temario.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="slide" id="slideFicha2">
+        <div class="slide-header">
+            <h1>🎓 Administración de Empresas</h1>
+            <h2>Ficha 2 de 5 · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <div class="fk-row">
+                <div class="fk"><span class="fk-n">12</span><span class="fk-l">asignaturas con simulador</span></div>
+                <div class="fk fk-green"><span class="fk-n">5</span><span class="fk-l">entran sin modificar el temario</span></div>
+                <div class="fk fk-amber"><span class="fk-n">7</span><span class="fk-l">como apoyo al curso</span></div>
+                <div class="fk fk-blue"><span class="fk-n">12</span><span class="fk-l">simuladores del catálogo</span></div>
+            </div>
+
+            <div class="two-col" style="margin-top:34px;">
+                <div>
+                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · 5</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador entra sin modificar el temario</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>1</td><td>Fundamentos de administración</td><td>T-Shirt <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>1</td><td>Fundamentos contables</td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>5</td><td>Emprendimiento y desarrollo empresarial</td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>6</td><td>Investigación de mercados</td><td>FOCUS <span class="badge badge-orange">N5</span></td></tr>
+                            <tr><td>8</td><td>Gerencia financiera</td><td>Corbatul <span class="badge badge-teal">N3-4</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · 7</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador se ajusta al curso y el docente conserva el control</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>3</td><td>Planeación</td><td>Business21 <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>4</td><td>Dirección</td><td>Business Global <span class="badge badge-orange">N5</span></td></tr>
+                            <tr><td>5</td><td>Matemáticas financieras</td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td></tr>
+                            <tr><td>5</td><td>Fundamentos de mercadeo</td><td>Food Company <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>8</td><td>Sistemas de información gerencial</td><td>InnovaTech <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>9</td><td>Negocios internacionales</td><td>Inter Pyme <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>9</td><td>Ética y responsabilidad social empresarial</td><td>ESG Management <span class="badge badge-orange">N5</span><br><small class="px-mention">+ SosteniTek ESG (PraxiLab)</small></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="px-extra">
+                <h3>🧪 Además, con PraxiLab · 1</h3>
+                <p class="px-extra-sub">Simuladores de práctica profesional contable · complementan la ficha y no suman en sus cifras</p>
+                <table class="data-table ficha-tbl" style="margin-top:12px;">
+                    <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                    <tbody>
+                        <tr><td>9</td><td>Tributaria</td><td><span class="px-sim">RentaSim</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="factor-accordion" style="margin-top:36px;">
+                <div class="factor-item active">
+                    <div class="factor-header factor-orange" onclick="toggleFactor(this)">
+                        <span>💡 Lo que gana el programa</span>
+                        <span class="factor-icon">▼</span>
+                    </div>
+                    <div class="factor-body">
+                        <div class="factor-content">Doce asignaturas, doce simuladores distintos: un simulador propio para cada una. El proceso administrativo tiene su recorrido —<strong>Business21</strong> en Planeación, en tercero, y <strong>Business Global</strong> en Dirección, en cuarto— y las áreas funcionales llegan con aplicación directa: Emprendimiento y desarrollo empresarial con <strong>Fitness Gym</strong>, Investigación de mercados con <strong>FOCUS</strong> y Gerencia financiera con <strong>Corbatul</strong>. En noveno, Inter Pyme y ESG Management acompañan Negocios internacionales y Ética y responsabilidad social empresarial.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="slide" id="slideFicha3">
+        <div class="slide-header">
+            <h1>🎓 Comercio Internacional</h1>
+            <h2>Ficha 3 de 5 · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <div class="fk-row">
+                <div class="fk"><span class="fk-n">8</span><span class="fk-l">asignaturas con simulador</span></div>
+                <div class="fk fk-green"><span class="fk-n">4</span><span class="fk-l">entran sin modificar el temario</span></div>
+                <div class="fk fk-amber"><span class="fk-n">4</span><span class="fk-l">como apoyo al curso</span></div>
+                <div class="fk fk-blue"><span class="fk-n">8</span><span class="fk-l">simuladores del catálogo</span></div>
+            </div>
+
+            <div class="two-col" style="margin-top:34px;">
+                <div>
+                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · 4</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador entra sin modificar el temario</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>2</td><td>Fundamentos contables</td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>2</td><td>Fundamentos de administración</td><td>T-Shirt <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>7</td><td>Procesos de exportación</td><td>Avocado Expand <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>E-Business</td><td>Business Advance <span class="badge badge-orange">N5</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · 4</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador se ajusta al curso y el docente conserva el control</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>3</td><td>International marketing</td><td>Coffee Time <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>4</td><td>Matemáticas financieras</td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td></tr>
+                            <tr><td>6</td><td>Formulación y evaluación de proyectos</td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>8</td><td>Plan de negocios de exportación</td><td>Inter Pyme <span class="badge badge-teal">N3-4</span></td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -807,7 +1071,7 @@
                         <span class="factor-icon">▼</span>
                     </div>
                     <div class="factor-body">
-                        <div class="factor-content">[[PARRAFO_PROGRAMA]]</div>
+                        <div class="factor-content">El núcleo profesional del programa tiene simulador propio: en séptimo, Procesos de exportación se trabaja con <strong>Avocado Expand</strong> y E-Business con <strong>Business Advance</strong>, ambos con aplicación directa. Al semestre siguiente, el Plan de negocios de exportación se apoya en <strong>Inter Pyme</strong>, de modo que el estudiante ya ha exportado en el simulador cuando formula su propio plan. La base contable y administrativa llega en segundo semestre, con ContaTrainer y T-Shirt.</div>
                     </div>
                 </div>
             </div>
@@ -815,27 +1079,150 @@
     </div>
 
 
-    <!-- ===================== SLIDE · ASIGNATURAS TRANSVERSALES =====================
-     CONDICIONAL. Este slide solo tiene sentido si al superponer las fichas aparecen
-     asignaturas que se repiten en TODOS los programas con encaje perfecto. Es el
-     argumento de escala («no son N proyectos, es uno»). Si en esta universidad no se
-     repiten, BORRA el slide entero — no lo fuerces.
-     ============================================================================= -->
-    <div class="slide" id="slideTransversales">
+
+    <div class="slide" id="slideFicha4">
         <div class="slide-header">
-            <h1>⚓ Las [[N_TRANSVERSALES_TXT]] asignaturas transversales</h1>
-            <h2>Están en los [[N_PROGRAMAS_TXT]] programas y en los [[N_PROGRAMAS_TXT]] entran sin modificar el temario: una sola implementación alcanza a toda la [[FACULTAD_CORTA]]</h2>
+            <h1>🎓 Contaduría Pública</h1>
+            <h2>Ficha 4 de 5 · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
-            <p style="color:#555;line-height:1.7;">Al superponer las [[N_PROGRAMAS_TXT]] fichas aparece lo que hace <strong style="color:var(--primary-dark);">rentable</strong> el proyecto: [[N_TRANSVERSALES_TXT]] asignaturas se repiten en los [[N_PROGRAMAS_TXT]] pregrados y en todas ellas el simulador cubre el núcleo del temario. <strong>Se capacita una vez y quedan cubiertos los [[N_PROGRAMAS_TXT]] programas</strong> — no son [[N_PROGRAMAS_TXT]] proyectos, es uno.</p>
+            <div class="fk-row">
+                <div class="fk"><span class="fk-n">6</span><span class="fk-l">asignaturas con simulador</span></div>
+                <div class="fk fk-green"><span class="fk-n">3</span><span class="fk-l">entran sin modificar el temario</span></div>
+                <div class="fk fk-amber"><span class="fk-n">3</span><span class="fk-l">como apoyo al curso</span></div>
+                <div class="fk fk-blue"><span class="fk-n">6</span><span class="fk-l">simuladores del catálogo</span></div>
+            </div>
+
+            <div class="two-col" style="margin-top:34px;">
+                <div>
+                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · 3</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador entra sin modificar el temario</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>1</td><td>Fundamentos contables</td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>1</td><td>Fundamentos de administración</td><td>T-Shirt <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>6</td><td>Finanzas privadas I</td><td>Corbatul <span class="badge badge-teal">N3-4</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · 3</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador se ajusta al curso y el docente conserva el control</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>2</td><td>Matemáticas financieras</td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td></tr>
+                            <tr><td>3</td><td>Procesos administrativos</td><td>Business21 <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>Formulación, evaluación y gestión de proyectos</td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="px-extra">
+                <h3>🧪 Además, con PraxiLab · 4</h3>
+                <p class="px-extra-sub">Simuladores de práctica profesional contable · complementan la ficha y no suman en sus cifras</p>
+                <table class="data-table ficha-tbl" style="margin-top:12px;">
+                    <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                    <tbody>
+                        <tr><td>7</td><td>Auditoría y aseguramiento financiero I</td><td><span class="px-sim">AudiTek</span></td></tr>
+                        <tr><td>7</td><td>Impuestos nacionales y territoriales</td><td><span class="px-sim">RentaSim</span></td></tr>
+                        <tr><td>8</td><td>Procedimiento tributario e información exógena</td><td><span class="px-sim">ProcediTek</span></td></tr>
+                        <tr><td>10</td><td>Ética y responsabilidad profesional</td><td><span class="px-sim">SosteniTek ESG</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="factor-accordion" style="margin-top:36px;">
+                <div class="factor-item active">
+                    <div class="factor-header factor-orange" onclick="toggleFactor(this)">
+                        <span>💡 Lo que gana el programa</span>
+                        <span class="factor-icon">▼</span>
+                    </div>
+                    <div class="factor-body">
+                        <div class="factor-content"><strong>ContaTrainer</strong> lleva el registro contable al simulador desde Fundamentos contables, en primer semestre, y <strong>Corbatul</strong> convierte Finanzas privadas I en decisiones de inversión y financiación. En séptimo y octavo, la línea <strong>PraxiLab</strong> cubre el ejercicio profesional del contador: AudiTek en Auditoría y aseguramiento financiero I, RentaSim en Impuestos nacionales y territoriales y ProcediTek en Procedimiento tributario e información exógena. Es el programa donde CompanyGame y PraxiLab se complementan más.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="slide" id="slideFicha5">
+        <div class="slide-header">
+            <h1>🎓 Economía</h1>
+            <h2>Ficha 5 de 5 · las asignaturas del programa que hoy pueden trabajarse con un simulador</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <div class="fk-row">
+                <div class="fk"><span class="fk-n">6</span><span class="fk-l">asignaturas con simulador</span></div>
+                <div class="fk fk-green"><span class="fk-n">2</span><span class="fk-l">entran sin modificar el temario</span></div>
+                <div class="fk fk-amber"><span class="fk-n">4</span><span class="fk-l">como apoyo al curso</span></div>
+                <div class="fk fk-blue"><span class="fk-n">6</span><span class="fk-l">simuladores del catálogo</span></div>
+            </div>
+
+            <div class="two-col" style="margin-top:34px;">
+                <div>
+                    <h3 class="fk-h fk-h-green">✅ Encaje perfecto · 2</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador entra sin modificar el temario</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>1</td><td>Fundamentos de administración</td><td>T-Shirt <span class="badge badge-green">N1-2</span></td></tr>
+                            <tr><td>1</td><td>Fundamentos contables</td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 class="fk-h fk-h-amber">🧩 Encaje parcial · 4</h3>
+                    <p style="color:#777;font-size:0.92em;">El simulador se ajusta al curso y el docente conserva el control</p>
+                    <table class="data-table ficha-tbl" style="margin-top:14px;">
+                        <thead><tr><th style="width:62px;">Sem.</th><th>Asignatura</th><th>Simulador</th></tr></thead>
+                        <tbody>
+                            <tr><td>7</td><td>Teorías del comercio internacional</td><td>Avocado Expand <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>7</td><td>Matemáticas financieras</td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td></tr>
+                            <tr><td>8</td><td>Formulación, evaluación y gestión de proyectos</td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td></tr>
+                            <tr><td>8</td><td>Fundamentos de mercadeo</td><td>Food Company <span class="badge badge-teal">N3-4</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="factor-accordion" style="margin-top:36px;">
+                <div class="factor-item active">
+                    <div class="factor-header factor-orange" onclick="toggleFactor(this)">
+                        <span>💡 Lo que gana el programa</span>
+                        <span class="factor-icon">▼</span>
+                    </div>
+                    <div class="factor-body">
+                        <div class="factor-content">El primer año de Economía comparte con el resto de la FACE la base de gestión: <strong>T-Shirt</strong> y <strong>ContaTrainer</strong> entran con aplicación directa en Fundamentos de administración y Fundamentos contables. En séptimo y octavo, los simuladores acompañan las asignaturas aplicadas del programa: <strong>Avocado Expand</strong> pone en operación la teoría del comercio internacional, <strong>Advisor Jr.</strong> las matemáticas financieras, y Fitness Gym y Food Company la formulación de proyectos y el mercadeo.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ===================== SLIDE · ASIGNATURAS TRANSVERSALES ===================== -->
+    <div class="slide" id="slideTransversales">
+        <div class="slide-header">
+            <h1>⚓ Las dos asignaturas transversales</h1>
+            <h2>Están en los cinco programas y en los cinco entran sin modificar el temario: una sola implementación alcanza a toda la FACE</h2>
+            <div class="slide-number"></div>
+        </div>
+        <div class="slide-content">
+            <p style="color:#555;line-height:1.7;">Al superponer las cinco fichas aparece lo que hace <strong style="color:var(--primary-dark);">rentable</strong> el proyecto: Fundamentos contables y Fundamentos de administración están en los cinco pregrados, en el primer año, y en las dos el simulador cubre el núcleo del temario. Detrás vienen otros dos simuladores que también recorren los cinco programas, como apoyo al curso: Advisor Jr. en Matemáticas financieras y Fitness Gym en la formulación de proyectos. <strong>Se capacita una vez y quedan cubiertos los cinco programas</strong> — no son cinco proyectos, es uno.</p>
 
             <div class="value-chain">
-                <div class="chain-box cb-green"><span class="cb-emoji">🚪</span>[[HITO_1]]<br><small style="font-weight:400;opacity:0.9;">[[HITO_1_DESC]]</small></div>
+                <div class="chain-box cb-green"><span class="cb-emoji">🚪</span>Primer año<br><small style="font-weight:400;opacity:0.9;">ContaTrainer y T-Shirt · 5 de 5</small></div>
                 <div class="chain-arrow">➜</div>
-                <div class="chain-box"><span class="cb-emoji">💰</span>[[HITO_2]]<br><small style="font-weight:400;opacity:0.9;">[[HITO_2_DESC]]</small></div>
+                <div class="chain-box"><span class="cb-emoji">💰</span>Mitad de carrera<br><small style="font-weight:400;opacity:0.9;">Advisor Jr. · 5 de 5 · 2.º a 7.º sem.</small></div>
                 <div class="chain-arrow">➜</div>
-                <div class="chain-box cb-teal"><span class="cb-emoji">🏁</span>[[HITO_3]]<br><small style="font-weight:400;opacity:0.9;">[[HITO_3_DESC]]</small></div>
+                <div class="chain-box cb-teal"><span class="cb-emoji">🏁</span>Recta final<br><small style="font-weight:400;opacity:0.9;">Fitness Gym · 5 de 5 · 5.º a 8.º sem.</small></div>
             </div>
 
             <table class="data-table">
@@ -843,26 +1230,28 @@
                     <tr><th>Asignatura</th><th>Simulador</th><th style="text-align:center;">Semestre</th><th style="text-align:center;">Programas</th><th style="text-align:center;">Grado</th></tr>
                 </thead>
                 <tbody>
-<!-- VARIABLE · una fila por asignatura transversal. -->
-                    <tr><td><strong>[[ASIGNATURA]]</strong></td><td>[[SIMULADOR]] <span class="badge badge-green">[[NIVEL]]</span></td><td style="text-align:center;">[[SEM]]</td><td style="text-align:center;">[[N_PROGRAMAS_NUM]] de [[N_PROGRAMAS_NUM]]</td><td style="text-align:center;"><span class="badge badge-green">Perfecto</span></td></tr>
+                    <tr><td><strong>Fundamentos contables</strong></td><td>ContaTrainer <span class="badge badge-green">N1-2</span></td><td style="text-align:center;">1.º · 2.º en Comercio Int.</td><td style="text-align:center;">5 de 5</td><td style="text-align:center;"><span class="badge badge-green">Perfecto</span></td></tr>
+                    <tr><td><strong>Fundamentos de administración</strong></td><td>T-Shirt <span class="badge badge-green">N1-2</span></td><td style="text-align:center;">1.º · 2.º en Comercio Int.</td><td style="text-align:center;">5 de 5</td><td style="text-align:center;"><span class="badge badge-green">Perfecto</span></td></tr>
+                    <tr><td><strong>Matemáticas financieras</strong></td><td>Advisor Jr. <span class="badge badge-teal">N1-2 / N3-4</span></td><td style="text-align:center;">2.º – 7.º</td><td style="text-align:center;">5 de 5</td><td style="text-align:center;"><span class="badge badge-amber">Apoyo</span></td></tr>
+                    <tr><td><strong>Formulación y evaluación de proyectos <small style="color:#999;">(Emprendimiento y desarrollo empresarial en Administración)</small></strong></td><td>Fitness Gym <span class="badge badge-teal">N3-4</span></td><td style="text-align:center;">5.º – 8.º</td><td style="text-align:center;">5 de 5</td><td style="text-align:center;"><span class="badge badge-amber">Apoyo</span><br><small style="color:#999;">perfecto en Adm.</small></td></tr>
                 </tbody>
             </table>
 
             <div class="card-grid" style="margin-top:34px;">
                 <div class="card bd-green">
                     <div class="card-icon">🤝</div>
-                    <h3>Una capacitación, [[N_PROGRAMAS_TXT]] programas</h3>
-                    <p>Los docentes de las mismas [[N_TRANSVERSALES_TXT]] asignaturas, de los [[N_PROGRAMAS_TXT]] pregrados, se capacitan <strong>juntos</strong> en los mismos [[N_TRANSVERSALES_TXT]] simuladores. Un solo calendario, un solo costo.</p>
+                    <h3>Una capacitación, cinco programas</h3>
+                    <p>Los docentes de las mismas dos asignaturas, de los cinco pregrados, se capacitan <strong>juntos</strong> en los mismos dos simuladores. Un solo calendario, un solo costo.</p>
                 </div>
                 <div class="card bd-teal">
                     <div class="card-icon">🧭</div>
                     <h3>Un arco completo de formación</h3>
-                    <p>El estudiante conoce el simulador en primer semestre, lo reencuentra en presupuesto y cierra con una simulación estratégica avanzada. <strong>Continuidad, no eventos aislados.</strong></p>
+                    <p>El estudiante conoce el simulador en primer año, lo reencuentra en matemáticas financieras y cierra formulando su propio proyecto. <strong>Continuidad, no eventos aislados.</strong></p>
                 </div>
                 <div class="card bd-purple">
                     <div class="card-icon">📐</div>
                     <h3>Un solo diseño instruccional</h3>
-                    <p>La guía docente, la rúbrica y el esquema de evaluación se diseñan una vez y se reutilizan en toda la [[FACULTAD_CORTA]].</p>
+                    <p>La guía docente, la rúbrica y el esquema de evaluación se diseñan una vez y se reutilizan en toda la FACE.</p>
                 </div>
             </div>
         </div>
@@ -872,19 +1261,19 @@
     <!-- ===================== SLIDE · LOS TRES MODELOS DE USO DOCENTE (FIJO) ===================== -->
     <div class="slide" id="slideModelos">
         <div class="slide-header">
-            <h1>🎚️ Los tres modelos de uso docente</h1>
-            <h2>El docente elige cuánto quiere cambiar de su curso — y puede empezar por el modelo de menor esfuerzo</h2>
+            <h1>🎚️ Tres formas de llevar el simulador al curso</h1>
+            <h2>El simulador se ajusta al curso que el docente ya dicta — no al revés</h2>
             <div class="slide-number"></div>
         </div>
         <div class="slide-content">
             <table class="data-table">
                 <thead>
-                    <tr><th>Modelo</th><th>Qué es</th><th>Aplica a</th><th style="text-align:center;">Duración</th><th style="text-align:center;">Peso en la nota</th><th style="text-align:center;">Esfuerzo</th></tr>
+                    <tr><th>Modelo</th><th>Qué es</th><th>Aplica a</th><th style="text-align:center;">Duración</th><th style="text-align:center;">Peso en la nota</th><th style="text-align:center;">Rol del docente</th></tr>
                 </thead>
                 <tbody>
-                    <tr><td><strong>A</strong> · El simulador <em>es</em> el curso</td><td>La partida estructura el semestre; cada ronda es una unidad temática</td><td>Encaje perfecto</td><td style="text-align:center;">8–10 semanas</td><td style="text-align:center;">30–40 %</td><td style="text-align:center;"><span class="badge badge-orange">Alto</span></td></tr>
-                    <tr><td><strong>B</strong> · El simulador es un <em>módulo</em></td><td>Bloque de sesiones; el docente activa solo las decisiones de su temática</td><td>Encaje parcial</td><td style="text-align:center;">3–5 sesiones</td><td style="text-align:center;">15–25 %</td><td style="text-align:center;"><span class="badge badge-amber">Medio</span></td></tr>
-                    <tr><td><strong>C</strong> · El simulador es la <em>fuente de datos</em></td><td>No se corre competencia: se usan los reportes como caso base del curso</td><td>Encaje parcial</td><td style="text-align:center;">1–2 sesiones</td><td style="text-align:center;">10–15 %</td><td style="text-align:center;"><span class="badge badge-green">Bajo</span></td></tr>
+                    <tr><td><strong>A</strong> · El simulador <em>es</em> el curso</td><td>La partida ya trae la estructura del semestre; cada ronda cubre una unidad temática</td><td>Encaje perfecto</td><td style="text-align:center;">8–10 semanas</td><td style="text-align:center;">30–40 %</td><td style="text-align:center;"><span class="badge badge-orange">Guía la partida</span></td></tr>
+                    <tr><td><strong>B</strong> · El simulador es un <em>módulo</em></td><td>Se inserta en las sesiones que el docente ya tiene programadas para su tema</td><td>Encaje parcial</td><td style="text-align:center;">3–5 sesiones</td><td style="text-align:center;">15–25 %</td><td style="text-align:center;"><span class="badge badge-amber">Activa el módulo</span></td></tr>
+                    <tr><td><strong>C</strong> · El simulador es la <em>fuente de datos</em></td><td>No se corre competencia: se usan los reportes de una partida ya jugada como caso base del curso</td><td>Encaje parcial</td><td style="text-align:center;">1–2 sesiones</td><td style="text-align:center;">10–15 %</td><td style="text-align:center;"><span class="badge badge-green">Recibe los reportes</span></td></tr>
                 </tbody>
             </table>
 
@@ -897,8 +1286,8 @@
                     </div>
                     <div class="factor-body">
                         <div class="factor-content">
-                            La partida <strong>estructura el semestre completo</strong>: cada ronda de decisiones corresponde a una unidad temática del programa. Es el modelo natural para las <strong>[[N_PERFECTO]] asignaturas que entran tal cual</strong>, donde el simulador ya cubre el núcleo del temario.<br><br>
-                            <strong>Requiere</strong> del docente: rediseñar el cronograma del curso y capacitarse a fondo en el simulador. <strong>Entrega</strong>: la experiencia formativa más completa y la evidencia de aprendizaje más rica.
+                            La partida <strong>ya trae la estructura del semestre</strong>: cada ronda de decisiones corresponde a una unidad temática del programa, así que no hay que crear material nuevo. Es el modelo natural para las <strong>20 asignaturas de aplicación directa</strong>, donde el simulador ya cubre el núcleo del temario.<br><br>
+                            El docente guía la partida y acompaña a los equipos; el simulador aporta la estructura. <strong>Resultado</strong>: la experiencia formativa más completa y la evidencia de aprendizaje más rica, con el menor trabajo de diseño para el docente.
                         </div>
                     </div>
                 </div>
@@ -910,8 +1299,8 @@
                     </div>
                     <div class="factor-body">
                         <div class="factor-content">
-                            El simulador ocupa un <strong>bloque acotado de sesiones</strong> dentro del curso. El docente activa únicamente las decisiones que corresponden a su temática y deja el resto en piloto automático.<br><br>
-                            <strong>Requiere</strong>: reservar 3 a 5 sesiones y una capacitación breve. <strong>Entrega</strong>: aplicación práctica del concepto sin tocar el resto del programa. Es el punto de entrada habitual para un docente que nunca ha usado un simulador.
+                            El simulador se inserta en un <strong>bloque acotado de sesiones</strong>, dentro del curso que el docente ya dicta. El docente activa únicamente las decisiones que corresponden a su temática y el resto queda en piloto automático — el resto del programa sigue exactamente igual.<br><br>
+                            Basta con reservar 3 a 5 sesiones; la capacitación es breve. <strong>Resultado</strong>: aplicación práctica del concepto sin tocar el resto del curso. Es el punto de entrada habitual para un docente que nunca ha usado un simulador.
                         </div>
                     </div>
                 </div>
@@ -923,8 +1312,8 @@
                     </div>
                     <div class="factor-body">
                         <div class="factor-content">
-                            <strong>No se corre competencia.</strong> Se toman los reportes que ya produjo una partida —estados financieros, informes de mercado, indicadores de planta— y se usan como <strong>caso base</strong> del curso.<br><br>
-                            <strong>Requiere</strong>: prácticamente nada del docente más allá de recibir los reportes. <strong>Entrega</strong>: datos realistas, coherentes entre sí y generados por los propios estudiantes. <strong>Es la clave de la expansión</strong>: una partida ya corrida puede alimentar varias asignaturas sin coste adicional.
+                            <strong>No se corre competencia.</strong> Se toman los reportes que ya produjo una partida —estados financieros, informes de mercado, indicadores de planta— y se usan como <strong>caso base</strong> del curso, tal como el docente ya lo dicta.<br><br>
+                            El docente no opera el simulador: solo recibe los reportes. <strong>Resultado</strong>: datos realistas, coherentes entre sí y generados por los propios estudiantes. <strong>Es la clave de la expansión</strong>: una partida ya corrida puede alimentar varias asignaturas sin trabajo adicional para nadie.
                         </div>
                     </div>
                 </div>
@@ -948,22 +1337,20 @@
                     <tr><th>Simulador</th><th>Resultado de aprendizaje que evidencia</th><th>Evidencia evaluable</th></tr>
                 </thead>
                 <tbody>
-<!-- SEMI-FIJO · esta tabla es el catálogo CompanyGame, no depende de la universidad.
-     DEJA solo los simuladores que aparecen en el mapeo de esta institución y borra el resto. -->
-                    <tr><td><strong>ContaTrainer</strong></td><td>Reconoce, mide y registra hechos económicos bajo el marco normativo vigente</td><td>Libro diario y estados financieros del estudiante</td></tr>
+<tr><td><strong>ContaTrainer</strong></td><td>Reconoce, mide y registra hechos económicos bajo el marco normativo vigente</td><td>Libro diario y estados financieros del estudiante</td></tr>
                     <tr><td><strong>Corbatul</strong></td><td>Diagnostica la situación financiera y decide inversión, financiación y capital de trabajo</td><td>Indicadores por ronda + memoria de justificación</td></tr>
-                    <tr><td><strong>Coffee Time / MarketGame</strong></td><td>Formula un mix de marketing y anticipa la respuesta del mercado</td><td>Plan de mercadeo vs. participación obtenida</td></tr>
-                    <tr><td><strong>T-Shirt / Sunny Day</strong></td><td>Toma decisiones integrales de dirección en un entorno competitivo</td><td>Bitácora de decisiones + resultado del ciclo</td></tr>
+                    <tr><td><strong>Coffee Time</strong></td><td>Formula un mix de marketing y anticipa la respuesta del mercado</td><td>Plan de mercadeo vs. participación obtenida</td></tr>
+                    <tr><td><strong>T-Shirt</strong></td><td>Toma decisiones integrales de dirección en un entorno competitivo</td><td>Bitácora de decisiones + resultado del ciclo</td></tr>
                     <tr><td><strong>FOCUS</strong></td><td>Diseña, ejecuta e interpreta investigación de mercados</td><td>Informe de investigación + decisión sustentada</td></tr>
                     <tr><td><strong>Business Chef / Fitness Gym</strong></td><td>Formula un plan de negocio viable y evalúa su sostenibilidad</td><td>Plan de negocio con proyección de flujos</td></tr>
                     <tr><td><strong>Advisor Jr.</strong></td><td>Aplica el valor del dinero en el tiempo a decisiones de inversión y financiación</td><td>Cuadro de amortización + recomendación sustentada</td></tr>
-                    <tr><td><strong>Milk Factory</strong></td><td>Planifica producción, capacidad y calidad bajo restricciones</td><td>Plan de operaciones + indicadores de planta</td></tr>
-                    <tr><td><strong>Business Strategy</strong></td><td>Formula, ejecuta y ajusta una estrategia competitiva integral</td><td>Cuadro de mando + informe del ciclo</td></tr>
                     <tr><td><strong>ESG Management</strong></td><td>Integra criterios ESG y sostiene el <em>trade-off</em> con la rentabilidad</td><td>Memoria de sostenibilidad con indicadores</td></tr>
-                    <tr><td><strong>Global 2020 / GlobalMarket</strong></td><td>Decide en entornos internacionales multimercado</td><td>Plan de internacionalización + riesgo país</td></tr>
-                    <tr><td><strong>SalesManager</strong></td><td>Gestiona fuerza de ventas: territorios, cuotas, incentivos</td><td>Plan comercial + cumplimiento de cuota</td></tr>
-                    <tr><td><strong>Trading</strong></td><td>Construye y gestiona un portafolio evaluando riesgo y retorno</td><td>Bitácora de operaciones + desempeño</td></tr>
                     <tr><td><strong>InnovaTech</strong></td><td>Gestiona innovación y transformación digital de la idea al mercado</td><td>Portafolio de proyectos priorizado</td></tr>
+                    <tr><td><strong>Business21 / Business Global</strong></td><td>Formula, ejecuta y ajusta una estrategia competitiva integral</td><td>Cuadro de mando + informe del ciclo</td></tr>
+                    <tr><td><strong>Food Company</strong></td><td>Formula estrategia de marketing en el sector de alimentos</td><td>Plan de marketing sectorial + resultado comercial</td></tr>
+                    <tr><td><strong>Inter Pyme / Avocado Expand</strong></td><td>Diseña y ejecuta la internacionalización de una empresa exportadora</td><td>Plan exportador + resultados por mercado</td></tr>
+                    <tr><td><strong>Hotel Virtual / Casa Guadalupe</strong></td><td>Opera un establecimiento de alojamiento y uno de restauración con criterio de servicio y margen</td><td>Escandallo, ocupación y resultado del periodo</td></tr>
+                    <tr><td><strong>Business Advance</strong></td><td>Diseña y opera un negocio digital: canal, conversión y rentabilidad</td><td>Plan de negocio digital + métricas de conversión</td></tr>
                 </tbody>
             </table>
 
@@ -993,12 +1380,12 @@
     <div class="slide" id="slideCierre">
         <div class="closing">
             <h1>¡Gracias!</h1>
-            <p class="thanks-sub">[[FACULTAD]] · [[UNIVERSIDAD]]</p>
-            <p>Las <strong>[[N_ENCAJE]] asignaturas</strong> están identificadas, con su simulador y su semestre. [[LLAMADA_A_LA_ACCION]]</p>
+            <p class="thanks-sub">Facultad de Ciencias Administrativas, Contables y Económicas · Universidad Popular del Cesar</p>
+            <p>Las <strong>44 asignaturas</strong> están identificadas, con su simulador y su semestre. Proponemos empezar por las dos asignaturas transversales de primer año, que llegan a los cinco programas a la vez.</p>
             <div class="contact-box">
                 <div class="contact-label">💼 Área Comercial</div>
                 <div class="contact-line">📧 <a href="mailto:ventas@simuladoresdenegocios.co">ventas@simuladoresdenegocios.co</a></div>
-                <div class="contact-line"><svg class="wa-icon" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> <a href="https://wa.me/573159756987">315 975 6987</a></div>
+                <div class="contact-line"><svg class="wa-icon" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg> <a href="https://wa.me/573189756987">318 975 6987</a></div>
                 <div class="contact-sep"></div>
                 <div class="contact-label">🤝 Área de Fidelización</div>
                 <div class="contact-line">📧 <a href="mailto:fidelizacion@simuladoresdenegocios.co">fidelizacion@simuladoresdenegocios.co</a></div>
@@ -1016,7 +1403,7 @@
                     <span class="sdn-col">Colombia</span>
                 </span>
             </div>
-            <div class="brand-pill">🎓 CompanyGame en la [[UNIVERSIDAD_CORTA]]</div>
+            <div class="brand-pill">🎓 CompanyGame en la UniCesar</div>
         </div>
     </div>
 
